@@ -1,5 +1,5 @@
 import { useState, useEffect } from "react";
-import Hero from "./sections/hero";
+import Hero from "./sections/hero.jsx";
 import Ticker from "./sections/ticker";
 import About from "./sections/about";
 import Projects from "./sections/projects";

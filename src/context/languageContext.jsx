@@ -41,6 +41,9 @@ export const translations = {
       tag: "Mi trabajo",
       title: "Proyectos",
       demo: "Ver demo",
+      buildingTag: "Ahora mismo estoy construyendo",
+      play: "Jugar ahora",
+      privateCode: "Código privado",
     },
     skills: {
       tag: "Tecnologias",
@@ -181,6 +184,9 @@ export const translations = {
       tag: "My work",
       title: "Projects",
       demo: "View demo",
+      buildingTag: "Currently building",
+      play: "Play now",
+      privateCode: "Private source",
     },
     skills: {
       tag: "Technologies",

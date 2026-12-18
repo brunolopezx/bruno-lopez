@@ -139,66 +139,13 @@ function About() {
             initial={{ opacity: 0, x: 40 }}
             animate={isInView ? { opacity: 1, x: 0 } : {}}
             transition={{ duration: 0.9, delay: 0.2 }}
-            className="relative"
+            className="relative flex items-center justify-center"
           >
-            <div
-              className="aspect-square relative overflow-hidden"
-              style={{ background: "#111111", border: "1px solid #1A1A2E" }}
-            >
-              <div
-                className="absolute inset-0"
-                style={{
-                  background:
-                    "radial-gradient(ellipse at 30% 70%, rgba(91,33,182,0.2) 0%, transparent 60%)",
-                }}
-              />
-              <div className="absolute inset-0 flex items-center justify-center">
-                <div className="text-center">
-                  <p
-                    className="font-serif text-8xl font-bold mb-4"
-                    style={{ color: "#1A1A2E" }}
-                  >
-                    BL
-                  </p>
-                  <div
-                    className="w-16 h-px mx-auto mb-4"
-                    style={{ background: "#5B21B6" }}
-                  />
-                  <p
-                    className="text-xs tracking-widest uppercase"
-                    style={{ color: "#3A3A5A" }}
-                  >
-                    Frontend Developer
-                  </p>
-                </div>
-              </div>
-              <div
-                className="absolute top-4 left-4 w-8 h-8"
-                style={{
-                  borderTop: "1px solid #5B21B6",
-                  borderLeft: "1px solid #5B21B6",
-                }}
-              />
-              <div
-                className="absolute top-4 right-4 w-8 h-8"
-                style={{
-                  borderTop: "1px solid #5B21B6",
-                  borderRight: "1px solid #5B21B6",
-                }}
-              />
-              <div
-                className="absolute bottom-4 left-4 w-8 h-8"
-                style={{
-                  borderBottom: "1px solid #5B21B6",
-                  borderLeft: "1px solid #5B21B6",
-                }}
-              />
-              <div
-                className="absolute bottom-4 right-4 w-8 h-8"
-                style={{
-                  borderBottom: "1px solid #5B21B6",
-                  borderRight: "1px solid #5B21B6",
-                }}
+            <div className="about-logo-wrapper">
+              <img
+                src="/logo.png"
+                alt="Bruno Lopez"
+                className="about-logo-img"
               />
             </div>
           </motion.div>

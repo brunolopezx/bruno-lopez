@@ -48,3 +48,24 @@ export const projects = [
     color: "#0A1A0F"
   }
 ]
+
+// Proyecto en desarrollo: se muestra aparte, debajo de la grilla de proyectos.
+// No lleva link a GitHub porque el código es privado.
+export const inProgressProject = {
+  title: "Pura Cantera",
+  category: {
+    es: "Juego web · En desarrollo",
+    en: "Web game · In development"
+  },
+  description: {
+    es: "Juego de modo carrera de fútbol: creás a tu jugador, elegís su camino desde las inferiores hasta el retiro y vivís cada temporada con decisiones, prensa, hinchada y vestuario. Las finales y los torneos de selección se juegan con minijuegos de habilidad (timing, reacción, precisión, memoria y secuencias).",
+    en: "Football career-mode game: create your player, shape their path from the youth ranks to retirement and live every season through decisions, press, fans and the locker room. Finals and international tournaments are played through skill-based minigames (timing, reaction, precision, memory and sequences)."
+  },
+  highlights: {
+    es: ["Reputación con 4 facciones", "Torneos Mundial / Copa América / Eurocopa", "Economía, tienda y logros"],
+    en: ["4-faction reputation system", "World Cup / Copa América / Euro tournaments", "Economy, shop and achievements"]
+  },
+  techs: ["React", "TypeScript", "Vite", "Zustand"],
+  demo: "https://www.puracantera.online",
+  logo: "src/assets/pura-cantera-logo.png"
+}
