@@ -1,3 +1,4 @@
+import puraCanteraLogo from "../assets/pura-cantera-logo.png"
 export const projects = [
   {
     id: 1,
@@ -67,5 +68,5 @@ export const inProgressProject = {
   },
   techs: ["React", "TypeScript", "Vite", "Zustand"],
   demo: "https://www.puracantera.online",
-  logo: "src/assets/pura-cantera-logo.png"
+    logo: puraCanteraLogo
 }
